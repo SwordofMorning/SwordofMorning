@@ -44,11 +44,11 @@ You can view my work experience by clicking <a href="https://swordofmorning.com/
 <!--START_SECTION:waka-->
 
 ```txt
-Markdown     2 hrs 22 mins         ██████████████▒░░░░░░░░░░   56.92 %
-Other        42 mins               ████▒░░░░░░░░░░░░░░░░░░░░   16.95 %
-TeX          26 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.50 %
-Bash         21 mins               ██░░░░░░░░░░░░░░░░░░░░░░░   08.65 %
-INI          6 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.76 %
+Markdown     2 hrs 19 mins         ██████████████▒░░░░░░░░░░   57.04 %
+Other        42 mins               ████▒░░░░░░░░░░░░░░░░░░░░   17.29 %
+TeX          26 mins               ██▓░░░░░░░░░░░░░░░░░░░░░░   10.71 %
+Bash         21 mins               ██▒░░░░░░░░░░░░░░░░░░░░░░   08.82 %
+INI          6 mins                ▓░░░░░░░░░░░░░░░░░░░░░░░░   02.82 %
 ```
 
 <!--END_SECTION:waka-->
